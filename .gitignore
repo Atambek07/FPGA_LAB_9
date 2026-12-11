@@ -1,0 +1,19 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swp.p
+*.bak
+*.pre-boundary
+
+# Office lock files
+.~lock.*#
+.~*
+~$*
+
+# Build output (main.hex is kept: SimulIDE loads it)
+*.elf
+*.o
+*.map
+*.lst
+__pycache__/

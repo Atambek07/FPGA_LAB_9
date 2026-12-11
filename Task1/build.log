@@ -1,0 +1,15 @@
+avr-gcc -mmcu=atmega8 -DF_CPU=1000000UL -Os -Wall -std=gnu99 -o main.elf main.c
+avr-size --mcu=atmega8 -C main.elf
+AVR Memory Usage
+----------------
+Device: atmega8
+
+Program:      70 bytes (0.9% Full)
+(.text + .data + .bootloader)
+
+Data:          0 bytes (0.0% Full)
+(.data + .bss + .noinit)
+
+
+avr-objcopy -O ihex -R .eeprom main.elf main.hex
+> Process Exit Code: 0
